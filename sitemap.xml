@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://smartrautomation.ca/followup-sheet/</loc>
+    <lastmod>2026-11-28T04:48:30.593Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://smartrautomation.ca/smartrbots/</loc>
+    <lastmod>2026-11-28T03:42:10.001Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://smartrautomation.ca/</loc>
+    <lastmod>2026-11-27T09:30:22.783Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://smartrautomation.ca/snackbar/tools/</loc>
     <lastmod>2026-11-11T04:23:34.780Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -21,18 +36,8 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://smartrautomation.ca/smartrbots/</loc>
-    <lastmod>2026-11-11T03:05:32.291Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
     <loc>https://smartrautomation.ca/snackandlearn/</loc>
     <lastmod>2026-11-05T02:06:52.834Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://smartrautomation.ca/</loc>
-    <lastmod>2026-11-04T19:59:14.455Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
