@@ -1,13 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://smartrautomation.ca/followup-sheet/</loc>
-    <lastmod>2026-11-28T07:38:14.780Z</lastmod>
+    <loc>https://smartrautomation.ca/workbench/</loc>
+    <lastmod>2026-12-04T03:40:48.989Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
     <loc>https://smartrautomation.ca/smartrbots/</loc>
-    <lastmod>2026-11-28T07:02:49.761Z</lastmod>
+    <lastmod>2026-12-03T20:53:15.555Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://smartrautomation.ca/followup-sheet/</loc>
+    <lastmod>2026-11-28T07:38:14.780Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
