@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://smartrautomation.ca/workbench/kits/</loc>
+    <lastmod>2026-12-04T03:41:17.134Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://smartrautomation.ca/workbench/course/</loc>
     <lastmod>2026-12-04T03:41:05.895Z</lastmod>
     <changefreq>weekly</changefreq>
