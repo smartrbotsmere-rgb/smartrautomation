@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://smartrautomation.ca/snackandlearn-replay/</loc>
+    <lastmod>2026-12-04T12:40:30.164Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://smartrautomation.ca/build-club/</loc>
     <lastmod>2026-12-04T12:40:22.812Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -8,11 +13,6 @@
   <url>
     <loc>https://smartrautomation.ca/</loc>
     <lastmod>2026-12-04T12:40:11.261Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://smartrautomation.ca/snackandlearn-replay/</loc>
-    <lastmod>2026-12-04T12:40:09.466Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
